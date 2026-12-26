@@ -29,6 +29,18 @@ transcribes and talks to the assistant's API, and Wear Engine carries
 messages/files between them. Full findings, route comparison and phased plan
 in [`research.md`](research.md) (in Spanish).
 
+## Integration
+
+How the bridge app talks to Muse is designed in
+[`docs/integration.md`](docs/integration.md). Short version: Muse has no
+public API or webhook for third-party apps today, and the WhatsApp side chat
+refuses app-authored messages — so the MVP route is **Muse Mail**: the bridge
+transcribes your voice on the phone, emails the transcript from your verified
+address to Muse's mailbox, and turns Muse's reply email into a phone
+notification that mirrors to the watch. Email-grade latency, zero approvals
+needed from Meta or Huawei; the doc also sketches the first-party device API
+we actually want.
+
 ## Links
 
 - Project site: coming soon
