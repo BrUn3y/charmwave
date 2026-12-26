@@ -27,7 +27,13 @@ text, but it has no public microphone or direct-network API: the watch is
 the face and the push-to-talk button, the Android phone captures voice,
 transcribes and talks to the assistant's API, and Wear Engine carries
 messages/files between them. Full findings, route comparison and phased plan
-in [`research.md`](research.md) (in Spanish).
+in [`research.md`](research.md) (in Spanish). The milestone plan — (1) watch +
+Android apps capturing and transferring audio, (2) on-phone transcription and
+the Muse integration, (3) replies on the watch — with acceptance criteria,
+technical risks and open validation questions, is in
+[`docs/charmwave-investigacion.md`](docs/charmwave-investigacion.md) (in
+Spanish). Nothing is implemented yet; voice capture on the watch itself is
+still an unvalidated hypothesis there.
 
 ## Integration
 

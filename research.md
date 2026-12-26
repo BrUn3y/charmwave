@@ -15,6 +15,8 @@
 
 **Ruta recomendada:** MVP en dos carriles en paralelo — (i) app Android puente + notificaciones espejadas para hablar/recibir texto sin tocar el reloj (días, sin aprobaciones), mientras (ii) tramitas cuenta de desarrollador + aprobación Wear Engine y validas el «hola mundo» Lite; después app Lite con avatar que dispara la captura en el teléfono vía P2P y muestra la respuesta troceada en mensajes de ≤1 KB.
 
+> **Documento complementario:** [`docs/charmwave-investigacion.md`](docs/charmwave-investigacion.md) (26 dic 2026) organiza el proyecto en tres hitos (captura/transferencia de audio, transcripción + integración con Muse, respuestas en el reloj) y toma la app comercial Voice Recorder como referencia de arquitectura. Ojo: esa investigación supone captura de voz en el reloj, que aquí no se encontró vía API pública Lite; la tensión queda expuesta como pregunta abierta en su §3 y refuerza investigar qué API usa Voice Recorder en sport watches antes de asumir ese eslabón.
+
 ---
 
 ## 1. Desarrollo de apps para el GT 6 Pro (Lite Wearable)

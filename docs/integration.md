@@ -10,7 +10,11 @@ docs or verified on this account · **[Proposed]** our design, buildable by us �
 
 > Companion doc: [`../research.md`](../research.md) (in Spanish) covers the
 > watch side — Lite Wearable apps, Wear Engine, Bluetooth SCO mic capture.
-> This doc covers the other half: phone bridge ↔ Muse.
+> This doc covers the other half: phone bridge ↔ Muse. The milestone plan
+> that ties both halves together (audio capture/transfer, transcription +
+> Muse integration, replies on the watch) lives in
+> [`charmwave-investigacion.md`](charmwave-investigacion.md) (in Spanish);
+> its Milestone 2 alternatives A/B/C map to the channels evaluated here.
 
 ## TL;DR
 
