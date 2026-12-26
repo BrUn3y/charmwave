@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CharmWave — Talk to your AI assistant from your Huawei Watch GT 6 Pro</title>
+<meta name="description" content="CharmWave: voice in, text out, with an animated companion (Ozzy) living on your Huawei Watch GT 6 Pro. Research, progress, roadmap and honest validation status.">
+<meta property="og:title" content="CharmWave — your assistant, on your wrist">
+<meta property="og:description" content="Talk to your AI assistant from your Huawei Watch GT 6 Pro. Voice in, text out, animated Ozzy companion. Research done, Android v0 built, watch app scaffolded.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23111' d='M16 28S4 20 4 12a6.5 6.5 0 0 1 12-3.6A6.5 6.5 0 0 1 28 12c0 8-12 16-12 16z'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="CharmWave home">
+    <svg class="brand-heart" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28S4 20 4 12a6.5 6.5 0 0 1 12-3.6A6.5 6.5 0 0 1 28 12c0 8-12 16-12 16z"/></svg>
+    <span>CharmWave</span><span class="brand-sub">· GT 6 Pro</span>
+  </a>
+  <nav class="topnav" aria-label="Sections">
+    <a href="#how">How it works</a>
+    <a href="#progress">Progress</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#research">Research</a>
+  </nav>
+  <a class="btn btn-ghost" href="https://github.com/BrUn3y/charmwave">GitHub Repo ↗</a>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Sibling project of <a href="https://brun3y.github.io/huawei-watch-realtime/">WristWave</a></p>
+      <h1>CharmWave: talk to your AI assistant from your wrist.</h1>
+      <p class="lede">Voice in, text out — with <strong>Ozzy</strong>, an animated companion, living on your
+      Huawei Watch GT 6 Pro like a little charm you can talk to. No need to take your phone out of your pocket.</p>
+      <ul class="badges" aria-label="Project status">
+        <li class="badge badge-done">✓ Research done</li>
+        <li class="badge badge-done">✓ Integration designed</li>
+        <li class="badge badge-wip">◐ Android v0 built</li>
+        <li class="badge badge-wip">◐ Watch app scaffold</li>
+        <li class="badge badge-todo">○ Not end-to-end yet</li>
+      </ul>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://github.com/BrUn3y/charmwave">View the repo</a>
+        <a class="btn btn-ghost" href="#roadmap">See the roadmap</a>
+      </div>
+      <p class="honest">Honest status: this is a work in progress. The pieces exist; the full loop
+      watch → phone → Muse → watch has <em>not</em> been validated on real hardware yet.</p>
+    </div>
+    <div class="hero-watch" aria-hidden="true">
+      <svg viewBox="0 0 240 240" role="img" aria-label="Illustration of the CharmWave watch face with Ozzy">
+        <defs>
+          <radialGradient id="face" cx="50%" cy="42%" r="65%">
+            <stop offset="0%" stop-color="#f4f4f4"/><stop offset="100%" stop-color="#000"/>
+          </radialGradient>
+        </defs>
+        <circle cx="120" cy="120" r="112" fill="url(#face)" stroke="#111" stroke-width="3"/>
+        <circle cx="120" cy="120" r="104" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="4 7" opacity=".55"/>
+        <!-- Ozzy placeholder: dog head in a spiked helmet, drawn simply -->
+        <g class="ozzy">
+          <path d="M120 38 l7 14 14-8 -3 16 16-2 -9 13 14 6 -15 8 10 12 -17-1 4 16 -15-8 -6 15 -6-15 -15 8 4-16 -17 1 10-12 -15-8 14-6 -9-13 16 2 -3-16 14 8z" fill="#e9e9e9" stroke="#999" stroke-width="2"/>
+          <ellipse cx="120" cy="112" rx="34" ry="30" fill="#fff" stroke="#111" stroke-width="2"/>
+          <path d="M92 96 q-10 22 2 34 M148 96 q10 22-2 34" fill="none" stroke="#999" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="107" cy="108" r="4.5" fill="#111"/><circle cx="133" cy="108" r="4.5" fill="#111"/>
+          <ellipse cx="120" cy="124" rx="7" ry="5" fill="#111"/>
+          <path d="M120 129 q0 7-8 8 M120 129 q0 7 8 8" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round"/>
+        </g>
+        <text x="120" y="172" text-anchor="middle" class="watch-state">LISTENING…</text>
+        <rect x="78" y="184" width="84" height="26" rx="13" fill="#111"/>
+        <text x="120" y="201" text-anchor="middle" class="watch-btn">🎙 TALK</text>
+      </svg>
+      <p class="hero-watch-note">Illustration of the planned watch face — avatar art still to come.</p>
+    </div>
+  </section>
+
+  <!-- WHAT / WHY -->
+  <section class="section" id="what">
+    <h2>What it is, and why</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>🎙️ Voice in</h3>
+        <p>Press and talk to the watch. Your voice is captured and transcribed on the phone —
+        ideally through the watch microphone itself, which is the big open question we're testing.</p>
+      </article>
+      <article class="card">
+        <h3>💬 Text out</h3>
+        <p>The assistant's reply comes back as text on the watch screen, readable at a glance,
+        mirrored as a notification or shown inside the watch app.</p>
+      </article>
+      <article class="card">
+        <h3>🐺 Animated companion</h3>
+        <p>Ozzy — a black dog in a spiked astronaut helmet and studded leather jacket — reacts on
+        screen: listening, thinking, answering. A charm, not just a chat box.</p>
+      </article>
+      <article class="card">
+        <h3>📱 Android bridge</h3>
+        <p>The <strong>Charm</strong> app on the phone does the heavy lifting: audio capture,
+        transcription, talking to Muse, and sending the reply back to the wrist.</p>
+      </article>
+    </div>
+    <p class="why">Why build it? The watch is already on your wrist all day, with a microphone, a speaker
+    and a gorgeous round screen — but no way to ask your own assistant anything. CharmWave closes that gap
+    without waiting for Huawei or Meta to ship it.</p>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how">
+    <h2>How it works</h2>
+    <p class="section-lede">Research showed the GT 6 Pro can't capture voice or reach the network from a
+    third-party app, so the watch is the <em>face</em> and the phone is the <em>bridge</em>:</p>
+    <ol class="flow">
+      <li class="flow-step">
+        <span class="flow-num">1</span>
+        <h3>⌚ Watch</h3>
+        <p>Ozzy on screen, big push-to-talk button, reply as text. Lite Wearable JS app (466×466).</p>
+        <span class="tag tag-wip">scaffold built</span>
+      </li>
+      <li class="flow-arrow" aria-hidden="true">→</li>
+      <li class="flow-step">
+        <span class="flow-num">2</span>
+        <h3>📱 Charm for Android</h3>
+        <p>Captures audio (watch mic via Bluetooth SCO — <em>unvalidated spike</em> — or phone mic),
+        transcribes on-device in es-MX.</p>
+        <span class="tag tag-wip">v0 built</span>
+      </li>
+      <li class="flow-arrow" aria-hidden="true">→</li>
+      <li class="flow-step">
+        <span class="flow-num">3</span>
+        <h3>✉️ Muse</h3>
+        <p>No public Muse API exists today, so the MVP sends the transcript via
+        <strong>Muse Mail</strong> from your verified address. Email-grade latency.</p>
+        <span class="tag tag-todo">mailbox not set up</span>
+      </li>
+      <li class="flow-arrow" aria-hidden="true">→</li>
+      <li class="flow-step">
+        <span class="flow-num">4</span>
+        <h3>🔔 Reply on the wrist</h3>
+        <p>Muse's reply becomes a phone notification that Huawei Health mirrors to the watch;
+        later, Wear Engine P2P straight into the watch app.</p>
+        <span class="tag tag-todo">to validate</span>
+      </li>
+    </ol>
+  </section>
+
+  <!-- PROGRESS -->
+  <section class="section" id="progress">
+    <h2>Progress</h2>
+    <p class="section-lede">Honest estimates by area — not marketing numbers. Nothing counts as done
+    until it's validated on the real watch and phone.</p>
+    <div class="overall">
+      <div class="overall-num"><span data-count="35">0</span>%</div>
+      <div class="overall-bar" role="img" aria-label="Overall progress estimate: 35 percent">
+        <div class="bar-fill" data-width="35"></div>
+      </div>
+      <p>Overall estimate</p>
+    </div>
+    <ul class="progress-list">
+      <li>
+        <div class="progress-head"><span>Research (watch platform, routes, risks)</span><strong>100%</strong></div>
+        <div class="bar"><div class="bar-fill done" data-width="100"></div></div>
+        <p>Deep research published in <a href="https://github.com/BrUn3y/charmwave/blob/main/research.md">research.md</a> with sources and labels.</p>
+      </li>
+      <li>
+        <div class="progress-head"><span>Integration design (how the app talks to Muse)</span><strong>100%</strong></div>
+        <div class="bar"><div class="bar-fill done" data-width="100"></div></div>
+        <p>Channels evaluated, Muse Mail MVP + message contract in <a href="https://github.com/BrUn3y/charmwave/blob/main/docs/integration.md">docs/integration.md</a>.</p>
+      </li>
+      <li>
+        <div class="progress-head"><span>Android bridge app “Charm”</span><strong>45%</strong></div>
+        <div class="bar"><div class="bar-fill" data-width="45"></div></div>
+        <p>v0 built and compiling in CI: SCO microphone spike, transcription, contract email, notification test.
+        Missing: validating SCO on hardware, automatic Gmail sending, reply detection.</p>
+      </li>
+      <li>
+        <div class="progress-head"><span>Watch app (Ozzy face)</span><strong>30%</strong></div>
+        <div class="bar"><div class="bar-fill" data-width="30"></div></div>
+        <p>Lite Wearable skeleton: screen, states, push-to-talk, stub transport.
+        Missing: Huawei developer account, signing, install on the real GT 6 Pro, Wear Engine, real avatar art.</p>
+      </li>
+      <li>
+        <div class="progress-head"><span>End-to-end loop</span><strong>10%</strong></div>
+        <div class="bar"><div class="bar-fill early" data-width="10"></div></div>
+        <p>The full voice → Muse → text-on-watch loop hasn't run once yet. That's the milestone that matters.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ROADMAP -->
+  <section class="section" id="roadmap">
+    <h2>Roadmap</h2>
+    <ol class="roadmap">
+      <li class="road-item">
+        <span class="road-state state-wip">In progress</span>
+        <div>
+          <h3>Phase 0 — Spikes &amp; paperwork</h3>
+          <ul>
+            <li>✓ Deep research + integration design published</li>
+            <li>◐ SCO spike: can Android capture the watch microphone outside a call? (app built, test pending)</li>
+            <li>○ Huawei developer account verification (1–2 business days)</li>
+            <li>○ “Hello world” Lite app installed on the real GT 6 Pro</li>
+            <li>○ Muse Mail mailbox setup + latency measurement</li>
+          </ul>
+        </div>
+      </li>
+      <li class="road-item">
+        <span class="road-state state-todo">Pending</span>
+        <div>
+          <h3>Milestone 1 — Capture &amp; transfer audio</h3>
+          <p>Watch + Android apps that capture voice and move it automatically to the phone.
+          Acceptance: record from the watch, play it back on the phone. Depends on the SCO spike
+          and on what the commercial Voice Recorder reference actually does on sport watches.</p>
+        </div>
+      </li>
+      <li class="road-item">
+        <span class="road-state state-wip">In progress</span>
+        <div>
+          <h3>Milestone 2 — Transcription &amp; Muse integration</h3>
+          <p>On-phone transcription (built) and an authorized, automated channel to Muse:
+          Muse Mail first, automatic Gmail sending next. Acceptance: send a written query from
+          Charm and get Muse's reply back automatically.</p>
+        </div>
+      </li>
+      <li class="road-item">
+        <span class="road-state state-todo">Pending</span>
+        <div>
+          <h3>Milestone 3 — Replies on the watch</h3>
+          <p>Readable reply text on the GT 6 Pro — mirrored notification first, Wear Engine P2P into
+          the watch app after Huawei approval (1–2 weeks). Acceptance: ask by voice from the watch,
+          read the answer without touching the phone.</p>
+        </div>
+      </li>
+      <li class="road-item">
+        <span class="road-state state-todo">Later</span>
+        <div>
+          <h3>Polish</h3>
+          <p>Real animated Ozzy frames per state, conversation history, gestures, maybe spoken replies.
+          Only after the loop works.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- RESEARCH -->
+  <section class="section" id="research">
+    <h2>Research highlights</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Lite Wearable, not ArkTS</h3>
+        <p>The GT 6 Pro runs JavaScript + HML + CSS apps (FA model) in DevEco Studio.
+        Most “Wearable” HarmonyOS docs with rich APIs are for the Watch 5 class and don't apply here.</p>
+      </article>
+      <article class="card">
+        <h3>No microphone or network API</h3>
+        <p>No public Lite Wearable API records the watch mic or reaches the internet.
+        The watch is the face; the phone is the bridge. Routing the watch mic over Bluetooth
+        SCO is a hypothesis — the spike in Charm v0 exists to settle it.</p>
+      </article>
+      <article class="card">
+        <h3>Wear Engine is the official channel</h3>
+        <p>Individual developers can apply for the permissions that matter: P2P messages/files
+        (≤1 KB / ≤4 MB) and template notifications. Approval takes 1–2 weeks.</p>
+      </article>
+      <article class="card">
+        <h3>A commercial clue</h3>
+        <p>Voice Recorder (Mobimax) suggests a watch app + Android companion architecture —
+        but on sport watches its watch app appears to only remote-control recording on the phone.
+        Promising reference, not proof.</p>
+      </article>
+      <article class="card">
+        <h3>No public Muse API</h3>
+        <p>Muse has no API or webhook for third-party apps today, and WhatsApp refuses
+        app-authored messages. The MVP channel is Muse Mail; the doc also sketches the
+        first-party device API we actually want.</p>
+      </article>
+      <article class="card">
+        <h3>Install = paperwork first</h3>
+        <p>Verified Huawei developer account, UDID, debug certificate + .p7b profile, signed .hap,
+        install via DevEco Assistant. There's even a report of a GT 6 Pro black-screening on the
+        empty template — hence “hello world” before everything.</p>
+      </article>
+    </div>
+    <p class="research-link">Full findings, sources and validation labels:
+      <a href="https://github.com/BrUn3y/charmwave/blob/main/research.md">research.md</a> ·
+      <a href="https://github.com/BrUn3y/charmwave/blob/main/docs/charmwave-investigacion.md">milestones &amp; risks</a> ·
+      <a href="https://github.com/BrUn3y/charmwave/blob/main/docs/huawei-developer-setup.md">Huawei setup guide</a>
+    </p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <h2>FAQ</h2>
+    <details>
+      <summary>Does it work already?</summary>
+      <p>Not end-to-end. The Android bridge v0 is built (SCO spike, transcription, contract email,
+      notification test) and the watch app is a skeleton with a simulated transport. The decisive
+      tests — watch microphone over SCO, notification mirroring, Muse Mail round-trip — are still pending.</p>
+    </details>
+    <details>
+      <summary>What's missing?</summary>
+      <p>Validating the watch microphone route, a Huawei developer account + signing to install the
+      watch app, Wear Engine approval for real watch↔phone messaging, a Muse Mail mailbox, and
+      automatic sending/reply detection in Charm. The roadmap above tracks each piece.</p>
+    </details>
+    <details>
+      <summary>When will it be ready?</summary>
+      <p>No date promises. Two clocks aren't ours: Huawei identity verification (1–2 business days)
+      and Wear Engine approval (1–2 weeks). The MVP loop doesn't need Wear Engine, so it can come first.</p>
+    </details>
+    <details>
+      <summary>Is my voice private?</summary>
+      <p>By design, audio stays on the phone: transcription runs on-device when available, and only
+      the transcript leaves — as an email you control. No secrets live on the watch.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="footer">
+  <p><strong>CharmWave</strong> 🌊 — a personal project by <a href="https://brun3y.github.io/">BrUn3y</a></p>
+  <nav aria-label="Footer">
+    <a href="https://github.com/BrUn3y/charmwave">GitHub repo</a>
+    <a href="https://github.com/BrUn3y/charmwave/blob/main/research.md">Research</a>
+    <a href="https://github.com/BrUn3y/charmwave/blob/main/docs/integration.md">Integration</a>
+    <a href="https://brun3y.github.io/huawei-watch-realtime/">WristWave (sibling)</a>
+  </nav>
+  <p class="footer-note">Estimates and statuses reflect the repo documentation; unvalidated items are labeled as such.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
