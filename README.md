@@ -33,7 +33,11 @@ the Muse integration, (3) replies on the watch — with acceptance criteria,
 technical risks and open validation questions, is in
 [`docs/charmwave-investigacion.md`](docs/charmwave-investigacion.md) (in
 Spanish). Nothing is implemented yet; voice capture on the watch itself is
-still an unvalidated hypothesis there.
+still an unvalidated hypothesis there. To install the watch app on a real
+GT 6 Pro, follow the step-by-step guide (in Spanish) in
+[`docs/huawei-developer-setup.md`](docs/huawei-developer-setup.md): Huawei
+developer account verification, DevEco Studio, UDID, signing, `.hap`
+install, and the separate Wear Engine approval.
 
 ## Integration
 

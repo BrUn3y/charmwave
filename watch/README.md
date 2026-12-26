@@ -80,6 +80,13 @@ touch the page.
 
 ## Requirements to build and install (none done yet)
 
+> 📘 **Step-by-step guide (in Spanish):**
+> [`../docs/huawei-developer-setup.md`](../docs/huawei-developer-setup.md) —
+> developer account verification from an existing HUAWEI ID, DevEco Studio
+> on Mac, UDID via DevEco Assistant, AppGallery Connect, manual signing
+> (`.p12`/`.cer`/`.p7b`), `.hap` install, Wear Engine approval, common
+> problems and a printable checklist.
+
 1. **Verified Huawei developer account** (individual: ID/passport + bank
    document; ~1–2 business days per official docs). The country chosen at
    verification cannot be changed later.
