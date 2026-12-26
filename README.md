@@ -21,11 +21,13 @@ itself, like a little charm you can talk to.
 
 ## Status
 
-🔬 **Research phase.** We are investigating what the GT 6 Pro (Lite Wearable)
-actually allows: app development and sideloading, microphone access,
-watch↔phone communication (Wear Engine, notifications, Bluetooth), and the
-best architecture for the bridge. Findings and the proposed design will land
-in [`research.md`](research.md).
+🔬 **Research done — yes, it's buildable, with a twist.** The GT 6 Pro (Lite
+Wearable) runs its own JS apps and can show the animated avatar and reply
+text, but it has no public microphone or direct-network API: the watch is
+the face and the push-to-talk button, the Android phone captures voice,
+transcribes and talks to the assistant's API, and Wear Engine carries
+messages/files between them. Full findings, route comparison and phased plan
+in [`research.md`](research.md) (in Spanish).
 
 ## Links
 
