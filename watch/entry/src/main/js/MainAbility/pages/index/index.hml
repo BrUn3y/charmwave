@@ -1,0 +1,24 @@
+<!-- CharmWave Watch — main screen, 466x466 round display.
+     Layout: avatar (Ozzy placeholder) + name + status pill + reply area
+     (scrollable list) + big push-to-talk button.
+     The avatar is a CSS placeholder for now; real Ozzy frames will use
+     image-animator (PNG/JPG frame sequences per state). See README.md. -->
+<div class="container">
+    <div class="avatar-wrap">
+        <div class="avatar-ring {{avatarClass}}">
+            <text class="avatar-glyph">🐺</text>
+        </div>
+    </div>
+    <text class="app-name">CharmWave</text>
+    <div class="status-pill {{statusClass}}">
+        <text class="status-text">{{statusText}}</text>
+    </div>
+    <list class="reply-list">
+        <list-item class="reply-item">
+            <text class="reply-text">{{replyText}}</text>
+        </list-item>
+    </list>
+    <div class="talk-button {{talkClass}}" onclick="onTalkTap">
+        <text class="talk-text">{{talkText}}</text>
+    </div>
+</div>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Micrófono: spike SCO (capturar el micrófono del reloj vía Bluetooth)
+         y transcripción con SpeechRecognizer. El audio no sale del teléfono
+         en esta versión; solo se envía texto por correo si el usuario lo pide. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- Bluetooth clásico (HFP/SCO) en Android 11 o anterior. -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN"
+        android:maxSdkVersion="30" />
+    <!-- Bluetooth en Android 12+: conectar con el reloj emparejado y
+         enrutar su micrófono por SCO. No se escanea BLE. -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+
+    <!-- Notificación de prueba / respuestas en Android 13+. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Sin Bluetooth la app sigue sirviendo para transcribir con el
+         micrófono del teléfono y probar notificaciones. -->
+    <uses-feature
+        android:name="android.hardware.bluetooth"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.microphone"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_charm"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_charm"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- TODO (siguiente paso, ver README): NotificationListenerService
+             para detectar la respuesta de Muse Mail y republicarla como
+             notificación hacia el reloj. No se incluye todavía para no
+             pedir un permiso sensible antes de validar el spike SCO. -->
+    </application>
+
+</manifest>

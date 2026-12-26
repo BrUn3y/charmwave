@@ -1,0 +1,12 @@
+# Signing material and build outputs — never commit these.
+*.p12
+*.cer
+*.p7b
+*.csr
+*.hap
+*.app
+signing/
+build/
+node_modules/
+oh_modules/
+.hvigor/

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Charm</string>
+    <string name="title">Charm — CharmWave</string>
+    <string name="subtitle">Voz desde el reloj, respuesta en texto. Versión de prueba: el micrófono del reloj por Bluetooth (SCO) aún no está validado en el GT 6 Pro.</string>
+
+    <string name="section_spike">1 · Spike: micrófono del reloj (SCO)</string>
+    <string name="spike_instructions">Pulsa el botón, espera a que conecte y habla cerca del reloj con el teléfono lejos o tapado. Si el medidor se mueve con tu voz en el reloj y la grabación se oye clara, el reloj es el micrófono. Si solo responde hablando al teléfono, SCO no funcionó.</string>
+    <string name="btn_spike_start">Probar micrófono del reloj</string>
+    <string name="btn_spike_stop">Detener grabación</string>
+    <string name="btn_play">Reproducir grabación</string>
+    <string name="spike_idle">Sin probar todavía.</string>
+    <string name="level_format">Nivel: %1$d%%</string>
+
+    <string name="section_talk">2 · Hablar y transcribir</string>
+    <string name="talk_instructions">Transcripción en el teléfono (es-MX). Si el spike SCO funcionó, se intenta usar la ruta del reloj; si no, el micrófono del teléfono. Puedes corregir el texto antes de enviarlo.</string>
+    <string name="btn_talk">Hablar</string>
+    <string name="btn_talk_stop">Detener</string>
+    <string name="hint_transcript">Tu orden aparecerá aquí…</string>
+
+    <string name="section_send">3 · Enviar a Muse (Muse Mail)</string>
+    <string name="send_instructions">MVP por correo: se abre tu app de correo con el mensaje ya compuesto (contrato CharmWave). Ojo: el buzón de Muse Mail aún no está configurado en tu cuenta; sin eso, el correo no llega a Muse. El envío automático con Gmail API es el paso siguiente.</string>
+    <string name="label_muse_mail">Dirección de Muse Mail</string>
+    <string name="hint_muse_mail">tu-handle@muse.ai</string>
+    <string name="btn_send">Enviar a Muse</string>
+
+    <string name="section_notify">4 · Salida al reloj (notificación)</string>
+    <string name="notify_instructions">Publica una notificación de texto largo para comprobar que Huawei Health la espeja al GT 6 Pro y que se lee completa en la muñeca.</string>
+    <string name="btn_notify">Probar notificación</string>
+    <string name="notif_channel_name">CharmWave</string>
+    <string name="notif_title">CharmWave</string>
+    <string name="notif_text">Respuesta de prueba de CharmWave. Si estás leyendo esto en tu GT 6 Pro, la salida de texto al reloj funciona: así llegarían las respuestas de Muse, con la primera línea como resumen y el detalle completo en el texto largo de la notificación.</string>
+</resources>

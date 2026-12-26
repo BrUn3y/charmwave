@@ -1,0 +1,153 @@
+/* CharmWave Watch — main screen styles.
+   Design width 466px (round AMOLED). Black background: on AMOLED black
+   pixels are off, which saves battery and matches the WristWave neon look.
+   Zone palette borrowed from WristWave: green #35D07F, blue #3FA7FF,
+   amber #FFB02E, red #FF4747, gray #7D8AA0. */
+
+.container {
+    width: 466px;
+    height: 466px;
+    background-color: #000000;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 53px;
+    padding-right: 53px;
+    padding-top: 28px;
+}
+
+.avatar-wrap {
+    width: 150px;
+    height: 150px;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Placeholder avatar: neon ring + glyph. Real Ozzy artwork will replace
+   this with image-animator frame sequences (see README.md). The ring color
+   and pulse speed encode the state. */
+.avatar-ring {
+    width: 138px;
+    height: 138px;
+    border-radius: 69px;
+    border-width: 4px;
+    border-color: #35D07F;
+    background-color: #0A0D12;
+    justify-content: center;
+    align-items: center;
+}
+
+.avatar-glyph {
+    font-size: 64px;
+    text-align: center;
+}
+
+.avatar-idle {
+    border-color: #35D07F;
+    animation: breathe 3s infinite;
+}
+
+.avatar-listening {
+    border-color: #FF4747;
+    animation: pulse 0.9s infinite;
+}
+
+.avatar-thinking {
+    border-color: #FFB02E;
+    animation: breathe 1.2s infinite;
+}
+
+.avatar-reply {
+    border-color: #3FA7FF;
+    animation: breathe 2s infinite;
+}
+
+.avatar-error {
+    border-color: #7D8AA0;
+}
+
+@keyframes breathe {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.12); }
+    100% { transform: scale(1); }
+}
+
+.app-name {
+    font-size: 30px;
+    font-weight: bold;
+    color: #F2F5F9;
+    text-align: center;
+    margin-top: 6px;
+}
+
+.status-pill {
+    margin-top: 8px;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 16px;
+    background-color: #0A0D12;
+    border-width: 2px;
+    border-color: #35D07F;
+}
+
+.status-text {
+    font-size: 22px;
+    color: #F2F5F9;
+    text-align: center;
+}
+
+.status-idle { border-color: #35D07F; }
+.status-listening { border-color: #FF4747; }
+.status-thinking { border-color: #FFB02E; }
+.status-reply { border-color: #3FA7FF; }
+.status-error { border-color: #7D8AA0; }
+
+.reply-list {
+    width: 360px;
+    height: 96px;
+    margin-top: 12px;
+}
+
+.reply-item {
+    width: 360px;
+    justify-content: center;
+}
+
+.reply-text {
+    font-size: 24px;
+    color: #C9D4E3;
+    text-align: center;
+    width: 340px;
+}
+
+.talk-button {
+    width: 300px;
+    height: 72px;
+    margin-top: 12px;
+    border-radius: 36px;
+    background-color: #35D07F;
+    justify-content: center;
+    align-items: center;
+}
+
+.talk-listening {
+    background-color: #FF4747;
+}
+
+.talk-busy {
+    background-color: #1B2330;
+}
+
+.talk-text {
+    font-size: 30px;
+    font-weight: bold;
+    color: #000000;
+    text-align: center;
+}
