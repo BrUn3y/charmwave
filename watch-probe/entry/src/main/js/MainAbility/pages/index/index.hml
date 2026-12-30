@@ -1,0 +1,16 @@
+<div class="page">
+  <text class="title">Sonda mic</text>
+  <text class="verdict">{{verdict}}</text>
+
+  <div class="row">
+    <input type="button" class="btn" value="1 ¿Existe?" onclick="probeModules" />
+    <input type="button" class="btn" value="2 Grabar 5s" onclick="probeRecord" />
+  </div>
+  <input type="button" class="btn wide" value="3 Listar archivos" onclick="probeFiles" />
+
+  <list class="log">
+    <list-item for="{{lines}}" tid="id" class="logitem">
+      <text class="logtext">{{$item.text}}</text>
+    </list-item>
+  </list>
+</div>

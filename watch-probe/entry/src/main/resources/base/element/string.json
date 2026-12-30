@@ -1,0 +1,6 @@
+{
+  "string": [
+    { "name": "app_name", "value": "Sonda mic" },
+    { "name": "mainability_description", "value": "CharmWave: sonda de microfono del reloj" }
+  ]
+}
