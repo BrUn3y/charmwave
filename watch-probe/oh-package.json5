@@ -1,0 +1,11 @@
+{
+  "name": "charmwave-watch-probe",
+  "version": "0.1.0",
+  "description": "CharmWave Watch - sonda de microfono (Lite Wearable, GT 6 Pro).",
+  "main": "",
+  "author": "BrUn3y",
+  "license": "",
+  "dependencies": {},
+  "devDependencies": {},
+  "modelVersion": "5.0.0"
+}

@@ -1,0 +1,41 @@
+{
+  "app": {
+    // ---------------------------------------------------------------------
+    // FIRMA — REEMPLAZA TODOS LOS VALORES DE ESTE BLOQUE.
+    // Nada de esto se sube al repo (.gitignore ya excluye .p12/.cer/.p7b).
+    // Lo más fácil: deja esto como está y usa en DevEco Studio
+    //   File > Project Structure > Signing Configs  (te lo rellena solo).
+    // ---------------------------------------------------------------------
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "/REEMPLAZA/ruta/charmwave.p12",
+          "storePassword": "REEMPLAZA_PASSWORD_DEL_P12",
+          "keyAlias": "REEMPLAZA_ALIAS",
+          "keyPassword": "REEMPLAZA_PASSWORD_DEL_ALIAS",
+          "certpath": "/REEMPLAZA/ruta/charmwave-debug.cer",
+          "profile": "/REEMPLAZA/ruta/charmwave-debug.p7b",
+          "signAlg": "SHA256withECDSA"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "targetSdkVersion": "5.1.0(18)",
+        "runtimeOS": "HarmonyOS"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [{ "name": "default", "applyToProducts": ["default"] }]
+    }
+  ]
+}

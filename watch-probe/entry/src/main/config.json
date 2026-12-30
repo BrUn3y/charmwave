@@ -1,0 +1,43 @@
+{
+  "app": {
+    "bundleName": "com.brun3y.charmwave.watch",
+    "vendor": "BrUn3y",
+    "version": { "code": 1, "name": "0.1.0" },
+    "apiVersion": { "compatible": 12, "target": 18 }
+  },
+  "deviceConfig": {
+    "default": { "process": "com.brun3y.charmwave.watch", "supportBackup": true }
+  },
+  "module": {
+    "name": ".MainAbility",
+    "package": "com.brun3y.charmwave.watch",
+    "deviceType": ["liteWearable"],
+    "distro": {
+      "deliveryWithInstall": true,
+      "installationFree": false,
+      "moduleName": "entry",
+      "moduleType": "entry"
+    },
+    "abilities": [
+      {
+        "name": ".MainAbility",
+        "description": "$string:mainability_description",
+        "icon": "$media:icon",
+        "label": "$string:app_name",
+        "launchType": "standard",
+        "type": "page",
+        "visible": true,
+        "skills": [
+          { "actions": ["action.system.home"], "entities": ["entity.system.home"] }
+        ]
+      }
+    ],
+    "js": [
+      {
+        "name": ".MainAbility",
+        "pages": ["pages/index/index"],
+        "window": { "designWidth": 466, "autoDesignWidth": false }
+      }
+    ]
+  }
+}
